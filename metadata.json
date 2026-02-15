@@ -1,0 +1,8 @@
+{
+  "name": "Infinity AI",
+  "description": "The world's most advanced, helpful, and versatile AI assistant featuring multiple operational modes and multimodal capabilities.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
